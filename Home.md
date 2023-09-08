@@ -10,12 +10,10 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 
 ### ACCOMMODATIONS
 
-Experience the festival in comfort by staying at one of our recommended hotels. Booking through our partner, Connections Housing, not only ensures convenience but also offers exclusive perks for festival attendees. Reserve your hotel room today!
+Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
 
-### DISCOVER D.C. DEALS
-Extend your stay in the nation's capital and explore all that D.C. has to offer. Visit Washington.org to find a curated selection of deals and discounts available during your cultural adventure in the city. Explore these enticing offers now!
 
-### GETTING TO DC
+### GETTING TO DC and the National Mall
 
 DC is easily accessible by various modes of transportation.
 
@@ -31,10 +29,32 @@ The DC area boasts three international airports, each offering convenient access
 *Pro Tip:* When booking flights, consider comparing prices across these airports. Special rates from partners like Southwest Airlines offer a 5% discount on all festival-bound flights.
 
 #### TRAIN:
-DC's Union Station is a major Amtrak hub, making it a convenient choice for travelers. Especially for Northeast residents, Amtrak is a convenient, fun, and eco-conscious way to travel.  It is centrally located within the city and is about a mile away from the 7th Street entrance (open to all audiences) of the mall. Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
+
+#### TRAIN:
+DC's Union Station is a major Amtrak hub, making it a convenient choice for travelers. Especially for Northeast residents, Amtrak is a convenient, fun, and eco-conscious way to travel.  **It is centrally located within the city and is about a mile away from the 7th Street entrance (open to all audiences) of the mall**. Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
 
 #### CAR:
 For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, **we strongly recommend using rideshare or the metro to avoid traffic and parking hassles**.
+
+#### DC Public Buses to National Mall 
+
+* Metrobus: 30, 32, 34, 36, 70, 74, 79
+[Image of Metrobus in Washington, D.C.]
+* DASH: D4, D6
+[Image of DASH bus in Washington, D.C.]
+* National Mall Trolley
+[Image of National Mall Trolley in Washington, D.C.]
+* Tour Buses
+[Image of Tour bus in Washington, D.C.]
+* Circulator Buses
+
+They circulate around the National Mall and cover areas from the [Union Station to the Lincoln Memorial](https://dccirculator.com/explore/where-we-go/national-mall/)
+Sept. 29: 7 am – 8 pm 
+Sept. 30: 9 am – 8 pm 
+Oct. 1:   9 am – 7 pm 
+<img width="427" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/3dae2ef9-89f7-4a2d-b6cb-a7759f6ba5d4">
+
+All buses are free to ride as of September 2023.
 
 ### GETTING AROUND DC
 
@@ -83,8 +103,11 @@ Embrace the world's cultures at the World Cultural Festival on the National Mall
 
 For event updates and additional information, visit our website or contact our event information desk.
 
-[WORLD CULTURE FESTIVAL](https://wcf.artofliving.org/)
 
+### DISCOVER D.C. DEALS
+Extend your stay in the nation's capital and explore all that D.C. has to offer. Visit [Washington.org](Washington.org) to find a curated selection of deals and discounts available during your cultural adventure in the city. 
+
+[WORLD CULTURE FESTIVAL](https://wcf.artofliving.org/)
 [Contact Information](https://wcf.artofliving.org/Contact/)
 
 *Note:* Please stay updated on event changes and travel advisories closer to the festival date for the latest information.

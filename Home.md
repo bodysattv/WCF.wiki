@@ -4,6 +4,17 @@
 
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 
+<img width="574" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/b46fd074-f865-4f97-b495-52f2b330fad1">
+
+[![Map]](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12422.378702985598!2d-77.04553973626507!3d38.88751437160837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b79b5aff3d31%3A0x3a08ab4ca2062741!2sNational%20Mall!5e0!3m2!1sen!2sus!4v1694149356922!5m2!1sen!2sus)
+
+### ACCOMMODATIONS
+
+Experience the festival in comfort by staying at one of our recommended hotels. Booking through our partner, Connections Housing, not only ensures convenience but also offers exclusive perks for festival attendees. Reserve your hotel room today!
+
+### DISCOVER D.C. DEALS
+Extend your stay in the nation's capital and explore all that D.C. has to offer. Visit Washington.org to find a curated selection of deals and discounts available during your cultural adventure in the city. Explore these enticing offers now!
+
 ### GETTING TO DC
 
 DC is easily accessible by various modes of transportation.
@@ -20,19 +31,43 @@ The DC area boasts three international airports, each offering convenient access
 *Pro Tip:* When booking flights, consider comparing prices across these airports. Special rates from partners like Southwest Airlines offer a 5% discount on all festival-bound flights.
 
 #### TRAIN:
-DC's Union Station is a major Amtrak hub, centrally located within the city, making it a convenient choice for travelers. Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
+DC's Union Station is a major Amtrak hub, making it a convenient choice for travelers. Especially for Northeast residents, Amtrak is a convenient, fun, and eco-conscious way to travel.  It is centrally located within the city and is about a mile away from the 7th Street entrance (open to all audiences) of the mall. Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
 
 #### CAR:
-For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, we strongly recommend using rideshare or the metro to avoid traffic and parking hassles.
+For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, **we strongly recommend using rideshare or the metro to avoid traffic and parking hassles**.
 
 ### GETTING AROUND DC
 
 Welcome to the nation's capital! Getting around is a breeze:
 
-- **DC Metro System:** The extensive metro system covers the city, providing easy access to the National Mall. [View Metro Map](HTTP://google.com).
 - **Ride-Share Apps:** Convenient and readily available. Consider using the Uber or Lyft discount code for added savings.
 - **Local DC Bus Tour:** Experience DC's attractions with a customized bus tour. [Book Your Tour Here](HTTP://google.com).
 - **Rentable Bikes & Scooters:** Eco-friendly and great for short trips. Find them throughout the city.
+- **DC Metro System:** The extensive metro system covers the city, providing easy access to the National Mall. 
+
+<img width="368" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/36e0bbab-cf68-4cda-966f-c9346f19aa1c">
+
+[View Metro Map](https://awesome-con.com/wp-content/uploads/2023/06/2023-System-Map.pdf).
+
+#### Weekend Metro Hours: 
+- Friday: 5 AM – 1 AM
+- Saturday: 7 AM – 1 AM
+- Sunday: 7 AM – 12 AM
+
+For help planning your trip and to confirm hours, please visit the [WMATA website](http://wmata.com/).
+
+Did you know? DC is a pedestrian and commuter-friendly city, with 58% of travel done by walking, biking, and public transit. Learn more about moving around DC from our friends at Washington.org: [Getting Around DC](https://www.washington.org/getting-around-washington-dc)
+
+*Pro Tip:* Use Google Maps with the bus symbol to find step-by-step public transit directions to your destination.
+
+#### FARE INFORMATION
+
+- Metrorail fares range from $2 to $6 one-way based on distance.
+- After 9:30 p.m. and on weekends, all fares are a flat $2 for one-way trips.
+- Metrobus fares are $2 for regular routes, with a $2 transfer discount when transferring to/from Metrorail.
+- Determine your fare using Metro's trip planner, considering the date and time you plan to travel.
+- [SmarTrip mobile pay](https://wmata.com/fares/MobilePay/index.cfm?) is the best option to skip fare vending machine lines. Download the SmarTrip app for iOS or Android to purchase a mobile SmarTrip card or passes.
+- One-Day Passes are available for $13, allowing unlimited trips on Metrorail and Metrobus throughout the day.
 
 ### PARKING:
 For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.

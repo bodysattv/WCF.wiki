@@ -1,0 +1,54 @@
+# WORLD CULTURAL FESTIVAL ADVISORY
+
+## TRAVEL & ACCOMMODATIONS
+
+Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
+
+### GETTING TO DC
+
+DC is easily accessible by various modes of transportation.
+
+#### FLYING:
+The DC area boasts three international airports, each offering convenient access to the festival:
+
+- **Reagan International Airport (DCA):** The closest airport to DC, easily reached via metro or rideshare.
+- **Dulles International Airport (IAD):** Located 24 miles west, it provides metro and rideshare connections to the city.
+- **Baltimore/Washington International Airport (BWI):** Approximately 30-40 minutes north, accessible by rideshare or bus.
+
+**Airport Transfer Deal:** Get to and from the airport with ease. [Use Code: AIRPORTDEAL](HTTP://google.com).
+
+*Pro Tip:* When booking flights, consider comparing prices across these airports. Special rates from partners like Southwest Airlines offer a 5% discount on all festival-bound flights.
+
+#### TRAIN:
+DC's Union Station is a major Amtrak hub, centrally located within the city, making it a convenient choice for travelers. Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
+
+#### CAR:
+For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, we strongly recommend using rideshare or the metro to avoid traffic and parking hassles.
+
+### GETTING AROUND DC
+
+Welcome to the nation's capital! Getting around is a breeze:
+
+- **DC Metro System:** The extensive metro system covers the city, providing easy access to the National Mall. [View Metro Map](HTTP://google.com).
+- **Ride-Share Apps:** Convenient and readily available. Consider using the Uber or Lyft discount code for added savings.
+- **Local DC Bus Tour:** Experience DC's attractions with a customized bus tour. [Book Your Tour Here](HTTP://google.com).
+- **Rentable Bikes & Scooters:** Eco-friendly and great for short trips. Find them throughout the city.
+
+### PARKING:
+For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.
+
+### METRO STATIONS CLOSE TO THE NATIONAL MALL:
+- **Smithsonian (Blue/Orange/Silver Line)** - Closest to the National Mall, but often very crowded during the festival.
+- **Federal Triangle (Blue/Orange/Silver Line)** - Located a short distance from the National Mall.
+- **L'Enfant Plaza (Blue/Orange/Silver/Green/Yellow Line)** - Convenient for festivalgoers, offering multiple metro line options.
+
+*Caution Advisory:* Smithsonian station may be the closest, but it tends to be extremely crowded during the festival on the Mall.
+
+Embrace the world's cultures at the World Cultural Festival on the National Mall. We can't wait to celebrate diversity and heritage with you!
+
+For event updates and additional information, visit our website or contact our event information desk.
+
+[Event Website](insert hyperlink to event website)
+[Contact Information](insert hyperlink to contact information)
+
+*Note:* Please stay updated on event changes and travel advisories closer to the festival date for the latest information.

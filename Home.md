@@ -84,6 +84,7 @@ Embrace the world's cultures at the World Cultural Festival on the National Mall
 For event updates and additional information, visit our website or contact our event information desk.
 
 [WORLD CULTURE FESTIVAL](https://wcf.artofliving.org/)
+
 [Contact Information](https://wcf.artofliving.org/Contact/)
 
 *Note:* Please stay updated on event changes and travel advisories closer to the festival date for the latest information.

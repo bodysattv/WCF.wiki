@@ -12,12 +12,13 @@ Experience the festival in comfort by staying at one of our [recommended hotels]
 
 ### GETTING TO DC and the National Mall
 <details>
-  <summary>.</summary>
+  <summary></summary>
   <p>
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
 
-
-#### FLYING:
+<details>
+  <summary>FLYING:</summary>
+  <p>
 The DC area boasts three airports, each offering convenient access to the festival:
 
 - **Ronald Reagan Washington National Airport (DCA):** The closest airport to DC, easily reached via metro **(Yellow/Blue)** or rideshare.
@@ -28,15 +29,22 @@ The DC area boasts three airports, each offering convenient access to the festiv
 
 *Pro Tip:* When booking flights, consider comparing prices across these airports. Special rates from partners like Southwest Airlines offer a 5% discount on all festival-bound flights. The code is **WAS** usually for regional flight searches
 
-#### TRAIN:
+</p>
+</details>
+<details>
+  <summary>TRAIN:</summary>
+  <p>
 DC's Union Station is a major Amtrak hub, making it a convenient choice for travelers. 
 - Especially for Northeast residents, Amtrak is a convenient, fun, and eco-conscious way to travel. Amtrak Acela and Northeast Regional lines service the East Coast corridor from DC up to Boston
 - It is centrally located within the city and is about a mile away from the 7th Street entrance (open to all audiences) of the mall (can walk of take Circulator bus). 
 - Metro Red Line has a stop here for transport to other areas of the city upon arrival or there are many taxis/rideshare opportunities.
 
 Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
-
-#### CAR:
+</p>
+</details>
+<details>
+  <summary>CAR:</summary>
+  <p>
 For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, **we strongly recommend using rideshare or the metro to avoid traffic and parking hassles**.
 
 #### DC Public Buses to National Mall 
@@ -61,7 +69,9 @@ Oct. 1:   9 am – 7 pm
 <img width="427" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/3dae2ef9-89f7-4a2d-b6cb-a7759f6ba5d4">
 
 All buses are free to ride as of September 2023.
-This is a question.</p>
+</p>
+</details>
+</p>
 </details>
 
 ### GETTING AROUND DC

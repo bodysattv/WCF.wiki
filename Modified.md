@@ -6,9 +6,12 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 
 [![Map]](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12422.378702985598!2d-77.04553973626507!3d38.88751437160837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b79b5aff3d31%3A0x3a08ab4ca2062741!2sNational%20Mall!5e0!3m2!1sen!2sus!4v1694149356922!5m2!1sen!2sus)
 
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d249328.92688712787!2d-122.417083!3d37.789955799999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1i700!2i450!5e0!3m2!1sen!2sus!4v1587423450606!5m1!1e1!12m1!1e3!3e0!4m0!4m0!" width="600" height="450" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+
+
 ### ACCOMMODATIONS
 
-Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
+Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. code
 
 ### GETTING TO DC and the National Mall
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.

@@ -11,9 +11,6 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
 
 ### GETTING TO DC and the National Mall
-<details>
-  <summary></summary>
-  <p>
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
 
 <details>
@@ -47,6 +44,9 @@ Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all
   <p>
 For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, **we strongly recommend using rideshare or the metro to avoid traffic and parking hassles**.
 
+
+[![Metrobus: 30, 32, 34, 36, 70, 74, 79](https://github.com/bodysattv/WCF/assets/16103599/bd97a7d1-3fab-4862-9399-84b4ff441e53)](https://www.wmata.com/service/bus/)
+
 #### DC Public Buses to National Mall 
 ![image](https://github.com/bodysattv/WCF/assets/16103599/bd97a7d1-3fab-4862-9399-84b4ff441e53)
 ![image](https://github.com/bodysattv/WCF/assets/16103599/0eb6d78a-a560-495c-8346-0366ed5e3042)
@@ -69,8 +69,6 @@ Oct. 1:   9 am – 7 pm
 <img width="427" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/3dae2ef9-89f7-4a2d-b6cb-a7759f6ba5d4">
 
 All buses are free to ride as of September 2023.
-</p>
-</details>
 </p>
 </details>
 

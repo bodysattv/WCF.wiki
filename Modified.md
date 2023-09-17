@@ -9,8 +9,8 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 ### ACCOMMODATIONS
 
 Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
-<details>
-  ### GETTING TO DC and the National Mall<summary></summary>
+
+### GETTING TO DC and the National Mall<details><summary></summary>
   <p>
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
 

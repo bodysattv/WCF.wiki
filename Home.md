@@ -2,6 +2,34 @@
 
 ## TRAVEL & ACCOMMODATIONS
 
+## README.md
+
+### Accordion Example
+
+This is an accordion example. Click on the title to expand and collapse the content.
+
+<details>
+  <summary>Accordion title</summary>
+  <p>Accordion content</p>
+</details>
+
+## README.md
+
+### Accordion Example
+
+This is another accordion example. The title is styled to be bold.
+
+<details>
+  <style>
+    details summary {
+      font-weight: bold;
+    }
+  </style>
+  <summary>Accordion title</summary>
+  <p>Accordion content</p>
+</details>
+
+
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 
 <img width="574" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/b46fd074-f865-4f97-b495-52f2b330fad1">

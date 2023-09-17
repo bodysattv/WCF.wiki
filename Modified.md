@@ -1,0 +1,121 @@
+# WORLD CULTURAL FESTIVAL ADVISORY
+
+## TRAVEL & ACCOMMODATIONS
+
+
+Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
+
+<img width="574" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/b46fd074-f865-4f97-b495-52f2b330fad1">
+
+[![Map]](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12422.378702985598!2d-77.04553973626507!3d38.88751437160837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b79b5aff3d31%3A0x3a08ab4ca2062741!2sNational%20Mall!5e0!3m2!1sen!2sus!4v1694149356922!5m2!1sen!2sus)
+
+### ACCOMMODATIONS
+
+Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
+
+### GETTING TO DC and the National Mall
+
+DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
+
+
+#### FLYING:
+The DC area boasts three airports, each offering convenient access to the festival:
+
+- **Ronald Reagan Washington National Airport (DCA):** The closest airport to DC, easily reached via metro **(Yellow/Blue)** or rideshare.
+- **Dulles International Airport (IAD):** Located 24 miles west, it provides metro **(Silver)** and rideshare connections to the city.
+- **Baltimore/Washington International Airport (BWI):** Approximately 30-40 minutes north, accessible by rideshare or bus.
+
+**Airport Transfer Deal:** Get to and from the airport with ease. [Use Code: AIRPORTDEAL](HTTP://google.com).
+
+*Pro Tip:* When booking flights, consider comparing prices across these airports. Special rates from partners like Southwest Airlines offer a 5% discount on all festival-bound flights. The code is **WAS** usually for regional flight searches
+
+#### TRAIN:
+DC's Union Station is a major Amtrak hub, making it a convenient choice for travelers. 
+- Especially for Northeast residents, Amtrak is a convenient, fun, and eco-conscious way to travel. Amtrak Acela and Northeast Regional lines service the East Coast corridor from DC up to Boston
+- It is centrally located within the city and is about a mile away from the 7th Street entrance (open to all audiences) of the mall (can walk of take Circulator bus). 
+- Metro Red Line has a stop here for transport to other areas of the city upon arrival or there are many taxis/rideshare opportunities.
+
+Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all trains to Washington for scheduling.
+
+#### CAR:
+For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, **we strongly recommend using rideshare or the metro to avoid traffic and parking hassles**.
+
+#### DC Public Buses to National Mall 
+![image](https://github.com/bodysattv/WCF/assets/16103599/bd97a7d1-3fab-4862-9399-84b4ff441e53)
+![image](https://github.com/bodysattv/WCF/assets/16103599/0eb6d78a-a560-495c-8346-0366ed5e3042)
+![image](https://github.com/bodysattv/WCF/assets/16103599/7451131c-bb69-498a-b829-db09677dca4e)
+![image](https://github.com/bodysattv/WCF/assets/16103599/3be62366-0702-4012-b8e8-0cb2e2adca81)
+![image](https://github.com/bodysattv/WCF/assets/16103599/6f3fa163-23d4-4f7a-9bc1-7a89e36db471)
+
+* [Metrobus: 30, 32, 34, 36, 70, 74, 79](https://www.wmata.com/service/bus/)
+* [DASH: D4, D6](https://www.dashbus.com/)
+* [National Mall Trolley](https://www.getyourguide.com/washington-dc-l62/)
+* [Tour Buses](https://www.bigbustours.com/en/washington-dc/washington-dc-sightseeing-tours)
+* [Circulator Buses](https://dccirculator.com)
+
+They circulate around the National Mall and cover areas from the [Union Station to the Lincoln Memorial](https://dccirculator.com/explore/where-we-go/national-mall/)
+
+Sept. 29: 7 am – 8 pm 
+Sept. 30: 9 am – 8 pm 
+Oct. 1:   9 am – 7 pm 
+
+<img width="427" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/3dae2ef9-89f7-4a2d-b6cb-a7759f6ba5d4">
+
+All buses are free to ride as of September 2023.
+
+### GETTING AROUND DC
+
+Welcome to the nation's capital! Getting around is a breeze:
+
+- **Ride-Share Apps:** Convenient and readily available. Consider using the Uber or Lyft discount code for added savings.
+- **Local DC Bus Tour:** Experience DC's attractions with a customized bus tour. [Book Your Tour Here](HTTP://google.com).
+- **Rentable Bikes & Scooters:** Eco-friendly and great for short trips. Find them throughout the city.
+- **DC Metro System:** The extensive metro system covers the city, providing easy access to the National Mall. [Metro's Trip Planner](https://www.wmata.com/schedules/trip-planner/)
+
+<img width="368" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/36e0bbab-cf68-4cda-966f-c9346f19aa1c">
+
+[View Metro Map](https://awesome-con.com/wp-content/uploads/2023/06/2023-System-Map.pdf).
+
+#### Weekend Metro Hours: 
+- Friday: 5 AM – 1 AM
+- Saturday: 7 AM – 1 AM
+- Sunday: 7 AM – 12 AM
+
+For help planning your trip and to confirm hours, please visit the [WMATA website](http://wmata.com/).
+
+Did you know? DC is a pedestrian and commuter-friendly city, with 58% of travel done by walking, biking, and public transit. Learn more about moving around DC from our friends at Washington.org: [Getting Around DC](https://www.washington.org/getting-around-washington-dc)
+
+*Pro Tip:* Use Google Maps with the bus symbol to find step-by-step public transit directions to your destination.
+
+#### FARE INFORMATION
+
+- Metrorail fares range from $2 to $6 one-way based on distance.
+- After 9:30 p.m. and on weekends, all fares are a flat $2 for one-way trips.
+- Metrobus fares are $2 for regular routes, with a $2 transfer discount when transferring to/from Metrorail.
+- Determine your fare using Metro's trip planner, considering the date and time you plan to travel.
+- [SmarTrip mobile pay](https://wmata.com/fares/MobilePay/index.cfm?) is the best option to skip fare vending machine lines. Download the SmarTrip app for iOS or Android to purchase a mobile SmarTrip card or passes.
+- One-Day Passes are available for $13, allowing unlimited trips on Metrorail and Metrobus throughout the day.
+
+### PARKING:
+For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.
+
+### METRO STATIONS CLOSE TO THE NATIONAL MALL:
+- **Smithsonian (Blue/Orange/Silver Line)** - Closest to the National Mall, but often very crowded during the festival.
+- **Federal Triangle (Blue/Orange/Silver Line)** - Located a short distance from the National Mall.
+- **L'Enfant Plaza (Blue/Orange/Silver/Green/Yellow Line)** - Convenient for festivalgoers, offering multiple metro line options.
+
+*Caution Advisory:* Smithsonian station may be the closest, but it tends to be extremely crowded during the festival on the Mall.
+
+Embrace the world's cultures at the World Cultural Festival on the National Mall. We can't wait to celebrate diversity and heritage with you!
+
+For event updates and additional information, visit our website or contact our event information desk.
+
+
+### DISCOVER D.C. DEALS
+Extend your stay in the nation's capital and explore all that D.C. has to offer. Visit [Washington.org](Washington.org) to find a curated selection of deals and discounts available during your cultural adventure in the city. 
+
+[WORLD CULTURE FESTIVAL](https://wcf.artofliving.org/)
+[Contact Information](https://wcf.artofliving.org/Contact/)
+
+*Note:* Please stay updated on event changes and travel advisories closer to the festival date for the latest information.
+Check back for updated road closures and Metro stop closures list here:

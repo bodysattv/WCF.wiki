@@ -141,10 +141,6 @@ The extensive metro system covers the city, providing easy access to the Nationa
 
 For help planning your trip and to confirm hours, please visit the [WMATA website](http://wmata.com/).
 
-Did you know? DC is a pedestrian and commuter-friendly city, with 58% of travel done by walking, biking, and public transit. Learn more about moving around DC from our friends at Washington.org: [Getting Around DC](https://www.washington.org/getting-around-washington-dc)
-
-*Pro Tip:* Use Google Maps with the bus symbol to find step-by-step public transit directions to your destination.
-
 <details>
   <summary>FARE INFORMATION:</summary>
   <p>
@@ -231,14 +227,20 @@ We have got a deal with BigBus Tours. They have created this [exclusive link for
 
 Extend your stay in the nation's capital and explore all that D.C. has to offer. Visit [Washington.org](Washington.org) to find a curated selection of deals and discounts available during your cultural adventure in the city. 
 
+
+
+</p>
+</details>
+
+Did you know? DC is a pedestrian and commuter-friendly city, with 58% of travel done by walking, biking, and public transit. Learn more about moving around DC from our friends at Washington.org: [Getting Around DC](https://www.washington.org/getting-around-washington-dc)
+
+*Pro Tip:* Use Google Maps with the bus symbol to find step-by-step public transit directions to your destination.
+
 [WORLD CULTURE FESTIVAL](https://wcf.artofliving.org/)
 [Contact Information](https://wcf.artofliving.org/Contact/)
 
 *Note:* Please stay updated on event changes and travel advisories closer to the festival date for the latest information.
 Check back for updated road closures and Metro stop closures list here:
 
-
-</p>
-</details>
 
 ## FAQs

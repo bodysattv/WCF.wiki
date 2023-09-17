@@ -11,7 +11,7 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
 
 ### GETTING TO DC and the National Mall<details><summary></summary>
-  <p>
+<p>
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
 
 
@@ -59,7 +59,7 @@ Oct. 1:   9 am – 7 pm
 <img width="427" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/3dae2ef9-89f7-4a2d-b6cb-a7759f6ba5d4">
 
 All buses are free to ride as of September 2023.
-Accordion content</p>
+</p>
 </details>
 
 ### GETTING AROUND DC

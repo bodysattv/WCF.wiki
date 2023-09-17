@@ -89,7 +89,7 @@ All buses are free to ride as of September 2023.
 **BigBus Tours:** 
 Discover the nation's capital city with Big Bus Tours. Our open-top sightseeing buses will take you on a journey through Washington DC's most impressive and iconic sights, with stops at the city's famous landmarks and attractions. Make the most of our flexible tours, which allow you to hop on and hop off our buses at different stops, conveniently located at key places of interest.
 
-We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). Mentioned below is a description from their website.
+Note: User [the exclusive link](https://affiliates.bigbuspartners.com/?r=artofliving13) that they have created for us. 
 
 
 
@@ -206,7 +206,7 @@ For event updates and additional information, visit our website or contact our e
   <summary>BIGBUS TOURS DEAL:</summary>
   <p>
 
-We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). Mentioned below is a description from their website.
+We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). 
 
 </p>
 </details>

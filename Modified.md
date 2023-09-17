@@ -1,21 +1,5 @@
 # WORLD CULTURAL FESTIVAL ADVISORY
 
-## TRAVEL & ACCOMMODATIONS
-<details>
-  <style>
-    details summary {
-      font-weight: bold;
-    }
-  </style>
-  <summary>## FAQ</summary>
-  <p>This is a question.</p>
-</details>
-
-<details>
-  <summary>## FAQ</summary>
-  <p>This is a question.</p>
-</details>where 
-
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 
 <img width="574" alt="image" src="https://github.com/bodysattv/WCF/assets/16103599/b46fd074-f865-4f97-b495-52f2b330fad1">
@@ -26,7 +10,7 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 
 Experience the festival in comfort by staying at one of our [recommended hotels](https://wcf.artofliving.org/hotels/?). Booking through our partner for convenience and exclusive rates for festival attendees. 
 <details>
-  <summary>### GETTING TO DC and the National Mall</summary>
+  ### GETTING TO DC and the National Mall<summary></summary>
   <p>
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
 

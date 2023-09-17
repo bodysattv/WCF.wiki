@@ -81,11 +81,16 @@ All buses are free to ride as of September 2023.
 <details>
   <summary>Circulator and Local Tour Buses:</summary>
   <p>
-0
-**BigBus Tours:** We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). Mentioned below is a description from their website.
+
+**Local DC Bus Tour:** Experience DC's attractions with a customized bus tour. 
+
+[![image](https://github.com/bodysattv/WCF/assets/16103599/6f3fa163-23d4-4f7a-9bc1-7a89e36db471)](https://dccirculator.com)
+
+**BigBus Tours:** 
 Discover the nation's capital city with Big Bus Tours. Our open-top sightseeing buses will take you on a journey through Washington DC's most impressive and iconic sights, with stops at the city's famous landmarks and attractions. Make the most of our flexible tours, which allow you to hop on and hop off our buses at different stops, conveniently located at key places of interest.
 
-Take your time sightseeing in Washington DC. Hop on and off as much as you like to discover and explore. Snap a few photos and hop back on the bus, or stay and soak up the atmosphere for hours. Buses arrive regularly, so it's completely up to you how you spend your time sightseeing in DC. You can even hop on our Night Tour to see the beauty of DC's famous landmarks illuminated after dark.
+We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). Mentioned below is a description from their website.
+
 
 
 **Circulator buses:**
@@ -99,9 +104,6 @@ Oct. 1:   9 am – 7 pm
 
 Note: Circulatory buses may not be operating during the WCF around the mall. 
 
-- **Local DC Bus Tour:** Experience DC's attractions with a customized bus tour. 
-
-[![image](https://github.com/bodysattv/WCF/assets/16103599/6f3fa163-23d4-4f7a-9bc1-7a89e36db471)](https://dccirculator.com)
 
 
 

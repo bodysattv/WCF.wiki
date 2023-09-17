@@ -1,6 +1,20 @@
 # WORLD CULTURAL FESTIVAL ADVISORY
 
 ## TRAVEL & ACCOMMODATIONS
+<details>
+  <style>
+    details summary {
+      font-weight: bold;
+    }
+  </style>
+  <summary>## FAQ</summary>
+  <p>This is a question.</p>
+</details>
+
+<details>
+  <summary>## FAQ</summary>
+  <p>This is a question.</p>
+</details>where 
 
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 

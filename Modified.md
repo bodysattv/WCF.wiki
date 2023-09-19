@@ -11,10 +11,6 @@
   This is an important section.
 </div>
 
-<div style="position: fixed; top: 0; right: 0; background-color: red; padding: 10px;">
-  This is an important section.
-</div>
-
 ## Event: 
 * Venue: The National Mall, D.C.
 * Time: 

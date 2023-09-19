@@ -5,6 +5,7 @@
     * Sept 29
     * Sept 30
     * Oct 1: 
+
 | Column 1 | Column 2 |
 |---|---|
 | This is the first column. | This is the second column. |

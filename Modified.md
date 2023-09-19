@@ -1,4 +1,9 @@
 # WORLD CULTURAL FESTIVAL TRAVEL ADVISORY
+| Column 1 | Column 2 |
+|---|---|
+| This is the first column. | This is the second column. |
+
+
 ## Event: 
 * Venue: The National Mall, D.C.
 * Time: 
@@ -6,9 +11,6 @@
     * Sept 30
     * Oct 1: 
 
-| Column 1 | Column 2 |
-|---|---|
-| This is the first column. | This is the second column. |
 
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 

@@ -1,8 +1,5 @@
 # WORLD CULTURAL FESTIVAL TRAVEL ADVISORY
-| Column 1 | Column 2 |
-|---|---|
-| This is the first column. | This is the second column. |
-
+| Column 1 
 
 ## Event: 
 * Venue: The National Mall, D.C.
@@ -15,7 +12,9 @@
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 
 [![Map](https://github.com/bodysattv/WCF/assets/16103599/b46fd074-f865-4f97-b495-52f2b330fad1)](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12422.378702985598!2d-77.04553973626507!3d38.88751437160837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b79b5aff3d31%3A0x3a08ab4ca2062741!2sNational%20Mall!5e0!3m2!1sen!2sus!4v1694149356922!5m2!1sen!2sus)
+| Column 2 |
 
+|---|---|
 
 
 ## GETTING TO DC 

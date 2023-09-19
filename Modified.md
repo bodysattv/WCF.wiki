@@ -1,4 +1,16 @@
 # WORLD CULTURAL FESTIVAL TRAVEL ADVISORY
+
+.important-section {
+  position: fixed;
+  top: 0;
+  right: 0;
+  background-color: red;
+  padding: 10px;
+}
+<div class="important-section">
+  This is an important section.
+</div>
+
 <div style="position: fixed; top: 0; right: 0; background-color: red; padding: 10px;">
   This is an important section.
 </div>

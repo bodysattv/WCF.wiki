@@ -1,15 +1,5 @@
 # WORLD CULTURAL FESTIVAL TRAVEL ADVISORY
 
-.important-section {
-  position: fixed;
-  top: 0;
-  right: 0;
-  background-color: red;
-  padding: 10px;
-}
-<div class="important-section">
-  This is an important section.
-</div>
 
 ## Event: 
 * Venue: The National Mall, D.C.
@@ -21,10 +11,80 @@
 
 Discover the world's diverse cultures at the World Cultural Festival on the National Mall with ease! Here's how to get to DC and navigate the city for an unforgettable festival experience.
 
+
+## DEALS & COUPONS
+
+<details>
+  <summary>TAXI:</summary>
+  <p>
+- UBER
+- LYFT
+- CAB
+</p>
+</details>
+
+<details>
+  <summary>BIGBUS TOURS DEAL:</summary>
+  <p>
+
+We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). 
+
+</p>
+</details>
+
+<details>
+  <summary>SHUTTLES AND RIDES:</summary>
+  <p>
+
+* Use our [special GOSHUTTLE rate](https://amerlimo.com/world-culture-festival-reservations/)
+
+* [FareRyder ride share link](www.google.com)
+</p>
+</details>
+
 [![Map](https://github.com/bodysattv/WCF/assets/16103599/b46fd074-f865-4f97-b495-52f2b330fad1)](https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12422.378702985598!2d-77.04553973626507!3d38.88751437160837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7b79b5aff3d31%3A0x3a08ab4ca2062741!2sNational%20Mall!5e0!3m2!1sen!2sus!4v1694149356922!5m2!1sen!2sus)
 
 
-## GETTING TO DC 
+## GETTING TO THE MALL
+<details>
+  <summary>DRIVING:</summary>
+  <p>
+For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, 
+
+
+</p>
+</details>
+<b> We strongly recommend using rideshare or the metro to avoid traffic and parking hassles.</b>
+<details>
+  <summary>PARKING:</summary>
+  <p>
+
+- CAR: For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.
+
+- BUS: 
+
+
+</p>
+</details>
+
+<details>
+  <summary>METRO STATIONS CLOSE TO THE NATIONAL MALL:</summary>
+  <p>
+
+
+
+- **Smithsonian (Blue/Orange/Silver Line)** - Closest to the National Mall, but often very crowded during the festival.
+- **Federal Triangle (Blue/Orange/Silver Line)** - Located a short distance from the National Mall.
+- **L'Enfant Plaza (Blue/Orange/Silver/Green/Yellow Line)** - Convenient for festivalgoers, offering multiple metro line options.
+
+*Caution Advisory:* Smithsonian station may be the closest, but it tends to be extremely crowded during the festival on the Mall.
+
+For event updates and additional information, visit our website or contact our event information desk.
+</p>
+</details>
+
+
+## COMING TO DC 
 DC is easily accessible by various modes of transportation. May visit [washington.org](http://washington.org/) to plan your trip.
 
 <details>
@@ -59,8 +119,9 @@ Check the [live listing](https://www.amtrak.com/trains-to-washington-dc?) of all
 <details>
   <summary>CAR:</summary>
   <p>
-For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, **we strongly recommend using rideshare or the metro to avoid traffic and parking hassles**.
+For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival and look for long-term parking. However, during the WCF, we strongly recommend using rideshare or the metro to avoid traffic and parking hassles.
 
+Long-term Parking:
 
 </p>
 </details>
@@ -172,34 +233,6 @@ For help planning your trip and to confirm hours, please visit the [WMATA websit
 </p>
 </details>
 
-## AROUND THE MALL
-
-<details>
-  <summary>PARKING:</summary>
-  <p>
-
-For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.
-
-</p>
-</details>
-
-<details>
-  <summary>METRO STATIONS CLOSE TO THE NATIONAL MALL:</summary>
-  <p>
-
-
-
-- **Smithsonian (Blue/Orange/Silver Line)** - Closest to the National Mall, but often very crowded during the festival.
-- **Federal Triangle (Blue/Orange/Silver Line)** - Located a short distance from the National Mall.
-- **L'Enfant Plaza (Blue/Orange/Silver/Green/Yellow Line)** - Convenient for festivalgoers, offering multiple metro line options.
-
-*Caution Advisory:* Smithsonian station may be the closest, but it tends to be extremely crowded during the festival on the Mall.
-
-Embrace the world's cultures at the World Cultural Festival on the National Mall. We can't wait to celebrate diversity and heritage with you!
-
-For event updates and additional information, visit our website or contact our event information desk.
-</p>
-</details>
 
 
 ## RECOMMENDATION, DEALS, AND TIPS
@@ -214,24 +247,6 @@ For event updates and additional information, visit our website or contact our e
 </p>
 </details>
 
-<details>
-  <summary>BIGBUS TOURS DEAL:</summary>
-  <p>
-
-We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). 
-
-</p>
-</details>
-
-<details>
-  <summary>SHUTTLES AND RIDES:</summary>
-  <p>
-
-* Use our [special GOSHUTTLE rate](https://amerlimo.com/world-culture-festival-reservations/)
-
-* [FareRyder ride share link](www.google.com)
-</p>
-</details>
 
 
 <details>
@@ -256,5 +271,3 @@ Did you know? DC is a pedestrian and commuter-friendly city, with 58% of travel 
 *Note:* Please stay updated on event changes and travel advisories closer to the festival date for the latest information.
 Check back for updated road closures and Metro stop closures list here:
 
-
-## FAQs

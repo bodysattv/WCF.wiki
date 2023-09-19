@@ -47,28 +47,20 @@ We have got a deal with BigBus Tours. They have created this [exclusive link for
 
 ## GETTING TO THE MALL
 <details>
-  <summary>DRIVING:</summary>
+  <summary>DRIVING and PARKING:</summary>
   <p>
-For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, 
+For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navigate to the festival. However, <b> We strongly recommend using rideshare or the metro to avoid traffic and parking hassles.</b>
+- CAR PARKING: For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.
 
+- BUS PARKING: 
 
-</p>
-</details>
-<b> We strongly recommend using rideshare or the metro to avoid traffic and parking hassles.</b>
-<details>
-  <summary>PARKING:</summary>
-  <p>
-
-- CAR: For those who prefer to drive, we recommend booking affordable parking in advance through SpotHero. Reserve your spot at the National Mall SpotHero Parking Page to enjoy discounts of up to 50% off drive-up rates.
-
-- BUS: 
 
 
 </p>
 </details>
 
 <details>
-  <summary>METRO STATIONS CLOSE TO THE NATIONAL MALL:</summary>
+  <summary>METRO:</summary>
   <p>
 
 
@@ -80,6 +72,26 @@ For DC Metro Area residents, Waze, Google Maps, and Apple Maps can help you navi
 *Caution Advisory:* Smithsonian station may be the closest, but it tends to be extremely crowded during the festival on the Mall.
 
 For event updates and additional information, visit our website or contact our event information desk.
+</p>
+</details>
+<details>
+  <summary>DC Public Buses:</summary>
+  <p>
+
+
+[![image](https://github.com/bodysattv/WCF/assets/16103599/bd97a7d1-3fab-4862-9399-84b4ff441e53)](https://www.wmata.com/service/bus/)
+* Metrobus: 30, 32, 34, 36, 70, 74, 79
+[![image](https://github.com/bodysattv/WCF/assets/16103599/0eb6d78a-a560-495c-8346-0366ed5e3042)](https://www.dashbus.com/)
+* DASH: D4, D6
+[![image](https://github.com/bodysattv/WCF/assets/16103599/7451131c-bb69-498a-b829-db09677dca4e)](https://www.getyourguide.com/washington-dc-l62/)
+* National Mall Trolley
+[![image](https://github.com/bodysattv/WCF/assets/16103599/3be62366-0702-4012-b8e8-0cb2e2adca81)](https://www.bigbustours.com/en/washington-dc/washington-dc-sightseeing-tours)
+
+All buses are free to ride as of September 2023.
+
+
+
+
 </p>
 </details>
 
@@ -130,26 +142,6 @@ Long-term Parking:
 
 Welcome to the nation's capital! Getting around is a breeze:
 
-<details>
-  <summary>DC Public Buses:</summary>
-  <p>
-
-
-[![image](https://github.com/bodysattv/WCF/assets/16103599/bd97a7d1-3fab-4862-9399-84b4ff441e53)](https://www.wmata.com/service/bus/)
-* Metrobus: 30, 32, 34, 36, 70, 74, 79
-[![image](https://github.com/bodysattv/WCF/assets/16103599/0eb6d78a-a560-495c-8346-0366ed5e3042)](https://www.dashbus.com/)
-* DASH: D4, D6
-[![image](https://github.com/bodysattv/WCF/assets/16103599/7451131c-bb69-498a-b829-db09677dca4e)](https://www.getyourguide.com/washington-dc-l62/)
-* National Mall Trolley
-[![image](https://github.com/bodysattv/WCF/assets/16103599/3be62366-0702-4012-b8e8-0cb2e2adca81)](https://www.bigbustours.com/en/washington-dc/washington-dc-sightseeing-tours)
-
-All buses are free to ride as of September 2023.
-
-
-
-
-</p>
-</details>
 
 <details>
   <summary>Circulator and Local Tour Buses:</summary>

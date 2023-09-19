@@ -235,7 +235,7 @@ For help planning your trip and to confirm hours, please visit the [WMATA websit
 
 
 
-## RECOMMENDATION, DEALS, AND TIPS
+## RECOMMENDATION AND TIPS
 
 
 <details>
@@ -250,7 +250,7 @@ For help planning your trip and to confirm hours, please visit the [WMATA websit
 
 
 <details>
-  <summary>DISCOVER OTHER D.C. DEALS:</summary>
+  <summary>DISCOVER D.C. DEALS:</summary>
   <p>
 
 

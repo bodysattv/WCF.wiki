@@ -15,11 +15,9 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 ## DEALS & COUPONS
 
 <details>
-  <summary>TAXI:</summary>
+  <summary>TAXI and Parking:</summary>
   <p>
-- UBER
-- LYFT
-- CAB
+SpotHero (Parking) [Pre-booking Link](https://drive.google.com/drive/folders/156BqV49Ng6w0Yw__oHLXklcXVCzyzFAE)
 </p>
 </details>
 
@@ -27,7 +25,7 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
   <summary>BIGBUS TOURS DEAL:</summary>
   <p>
 
-We have got a deal with BigBus Tours. They have created this [exclusive link for us](https://affiliates.bigbuspartners.com/?r=artofliving13). 
+We have got a deal with BigBus Tours. Use the [exclusive link](https://affiliates.bigbuspartners.com/?r=artofliving13) created for us. 
 
 </p>
 </details>
@@ -38,7 +36,7 @@ We have got a deal with BigBus Tours. They have created this [exclusive link for
 
 * Use our [special GOSHUTTLE rate](https://amerlimo.com/world-culture-festival-reservations/)
 
-* [FareRyder ride share link](www.google.com)
+* FareRyder: 10% discount code " WCF23 ". Here is the link for the [Google Play Store](https://play.google.com/store/apps/details?id=com.ecarrafareryder.android&hl=en_US) and [Apple App Store](https://apps.apple.com/us/app/fareryder/id1483605475)
 </p>
 </details>
 

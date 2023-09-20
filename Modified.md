@@ -16,8 +16,10 @@ Discover the world's diverse cultures at the World Cultural Festival on the Nati
 
 <details>
   <summary>TAXI and Parking:</summary>
-  <p>
-SpotHero (Parking) [Pre-booking Link](https://drive.google.com/drive/folders/156BqV49Ng6w0Yw__oHLXklcXVCzyzFAE)
+<b>Parking</b><br><br>
+We recommend booking convenient and affordable parking in advance through SpotHero, the nation's leading parking reservations app.<br><br>
+To reserve your parking spot for the World Culture Festival, visit the
+<a href="https://spothero.app.link/ts1p2NqSe1?kind=destination&id=589&$3p=a_hasoffers&$affiliate_json=http%3A%2F%2Ftracking.spothero.com%2Faff_c%3Foffer_id%3D1%26aff_id%3D1694%26file_id%3D28%26source%3Dworldculturefestival%26aff_sub2%3Dparkingpage%26format%3Djson"> National Mall SpotHero Parking Page </a> and book a spot with rates up to 50% off drive-up.
 </p>
 </details>
 
